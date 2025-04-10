@@ -10,7 +10,7 @@ To run the automation tests for an Unreal Engine project, run:
 uet test
 ```
 
-All of the same `-e` engine argument variations described on the [`uet build` page for projects](building_projects.mdx) also apply to `uet test`.
+All of the same `-e` engine argument variations described on the [`uet build` page for projects](https://github.com/RedpointGames/uet/wiki/Building-an-Unreal-Engine-project) also apply to `uet test`.
 
 ## Specifying the prefix for tests to run
 
