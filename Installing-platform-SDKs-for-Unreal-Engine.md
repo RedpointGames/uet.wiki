@@ -44,7 +44,7 @@ uet install-sdks ... --console PlatformName=\\NETWORK\Share\To\ConfidentialPlatf
 
 The format of the JSON file (without comments) is as follows:
 
-```json
+```jsonc
 {
     // The version of the SDK, used to tell whether this
     // version of the SDK has already been installed.
