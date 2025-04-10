@@ -1,8 +1,6 @@
 UET can run automation tests for an Unreal Engine project using just the `.uproject` file. For a more complete list of options, use `uet test --help`.
 
-:::info
-`uet test` only works for `.uproject` and `.uplugin` files. If you've set up a `BuildConfig.json` file, use `uet build --test` instead.
-:::
+**ℹ️ Info:** `uet test` only works for `.uproject` and `.uplugin` files. If you've set up a `BuildConfig.json` file, use `uet build --test` instead.
 
 ## Testing a project
 
