@@ -30,7 +30,7 @@ This can be a path to either a source engine (e.g. cloned from GitHub or Perforc
 
 ### ... using an engine from a UEFS package tag
 
-You can build a project using [Unreal Engine stored in a UEFS package](storage_virtualisation_with_uefs.mdx) with:
+You can build a project using Unreal Engine stored in a UEFS package with:
 
 ```bash
 uet build -e uefs:container.registry.com/package/unreal-engine:tag
