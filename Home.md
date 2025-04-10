@@ -1,5 +1,3 @@
-# Welcome
-
 To download and install UET:
 
 1. [Download the latest release of UET for your platform](https://github.com/RedpointGames/uet/releases)
