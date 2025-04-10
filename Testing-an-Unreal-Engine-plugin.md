@@ -12,7 +12,7 @@ To run the automation tests for an Unreal Engine plugin, run:
 uet test -e 5.3
 ```
 
-As with `uet build`, you must specify the engine version when running automation tests for a plugin. All of the same `-e` engine argument variations described on the [`uet build` page for plugins](building_plugins.mdx) also apply to `uet test`.
+As with `uet build`, you must specify the engine version when running automation tests for a plugin. All of the same `-e` engine argument variations described on the [`uet build` page for plugins](https://github.com/RedpointGames/uet/wiki/Building-an-Unreal-Engine-plugin) also apply to `uet test`.
 
 ## Specifying the prefix for tests to run
 
