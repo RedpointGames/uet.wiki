@@ -58,20 +58,20 @@ By default `uet build` will build the plugin for the host platform. You can buil
 uet build --platform Android --platform Linux
 ```
 
-### ... for distribution on the Marketplace
+### ... for distribution on Fab
 
-By default the plugin will not be packaged for distribution. You can package the plugin for Marketplace distribution with:
+By default the plugin will not be packaged for distribution. You can package the plugin for distribution on Fab with:
 
 ```bash
-uet build --plugin-package marketplace
+uet build --plugin-package fab
 ```
 
-### ... for distribution outside the Marketplace
+### ... for distribution outside Fab
 
-You can package the plugin for distribution outside of the Marketplace (i.e. including the binaries in the resulting package) with:
+You can package the plugin for distribution outside of Fab (i.e. including the binaries in the resulting package) with:
 
 ```bash
-uet build --plugin-package redistributable
+uet build --plugin-package generic
 ```
 
 ### ... with a specific plugin version specified
