@@ -33,7 +33,7 @@ In both cases, RKM will automatically detect the existing cluster and join it.
 
 RKM will create a kubeconfig for an initial admin user when the cluster is first created.
 
-To connect to your cluster via `kubectl`, on the machine that first ran `uet cluster create`, run:
+To connect to your cluster via `kubectl`, on the machine that first ran `uet cluster start`, run:
 
 ```
 cat /opt/rkm/*/kubeconfigs/users/user-admin.kubeconfig
@@ -43,4 +43,7 @@ This will give you a kubeconfig file that you can download to your local machine
 
 ## Upgrading the cluster
 
-To upgrade the cluster, run `uet upgrade` then `uet cluster start` on each machine in the cluster.
+To upgrade the cluster:
+
+- Run `uet upgrade` then `uet cluster start` on the controller machine (the first machine that ran `uet cluster start`), and make sure the service starts up again successfully.
+- Then run `uet upgrade` and `uet cluster start` on each joined machine.
