@@ -43,4 +43,4 @@ This will give you a kubeconfig file that you can download to your local machine
 
 ## Upgrading the cluster
 
-To upgrade the cluster, run `uet upgrade; uet cluster start` on each machine in the cluster.
+To upgrade the cluster, run `uet upgrade` then `uet cluster start` on each machine in the cluster.
